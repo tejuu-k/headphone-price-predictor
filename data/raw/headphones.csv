@@ -1,0 +1,523 @@
+product_name,brand,price_inr,rating,num_reviews,battery_hours,connectivity,form_factor,noise_cancellation,has_mic,bluetooth_version,water_resistant,driver_size_mm,charging_type,warranty_years
+boAt Rockerz 450 Bluetooth On Ear Headphones,boAt,1299,4.1,45230,15,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Rockerz 550 Bluetooth On Ear Headphones,boAt,1799,4.1,32100,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Rockerz 400 Bluetooth On Ear Headphones,boAt,999,4.0,28500,8,Bluetooth,On-ear,None,Yes,4.1,No,40,Micro-USB,1
+boAt Rockerz 480 Bluetooth On Ear Headphones,boAt,1199,4.1,19800,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Rockerz 370 Wireless Headphones,boAt,849,3.9,15200,8,Bluetooth,On-ear,None,Yes,4.1,No,40,Micro-USB,1
+boAt Rockerz 510 Bluetooth On Ear Headphones,boAt,1299,4.0,22100,20,Bluetooth,On-ear,None,Yes,5.0,No,50,Micro-USB,1
+boAt Rockerz 600 Bluetooth Headphones,boAt,1599,4.1,18700,22,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Rockerz 610 Bluetooth Headphones,boAt,1799,4.1,13400,15,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 550 Pro Headphones,boAt,2499,4.2,10200,70,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+boAt Nirvana 751 ANC Headphones,boAt,3499,4.2,8900,65,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Nirvana 751 ANC Over Ear Headphones Active,boAt,4499,4.2,7600,65,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 450 Pro Bluetooth Headphones,boAt,1799,4.1,9800,70,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 480 Pro Wireless On Ear,boAt,1499,4.0,8200,40,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+Sony WH-1000XM5 Wireless Noise Cancelling Headphones,Sony,24990,4.6,52000,30,Bluetooth,Over-ear,ANC,Yes,5.2,No,30,USB-C,1
+Sony WH-1000XM4 Wireless Noise Cancelling Headphones,Sony,19990,4.6,78000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony WH-1000XM3 Wireless Noise Cancelling Headphones,Sony,15990,4.5,45000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Sony WH-CH710N Wireless Noise Cancelling Headphones,Sony,8990,4.3,22000,35,Bluetooth,Over-ear,ANC,Yes,5.0,No,30,USB-C,1
+Sony WH-CH720N Wireless Noise Cancelling Headphones,Sony,10990,4.4,15000,35,Bluetooth,Over-ear,ANC,Yes,5.2,No,30,USB-C,1
+Sony MDR-XB550AP Wired Headphone,Sony,2290,4.3,38000,0,Wired,On-ear,None,Yes,0,No,30,3.5mm,1
+Sony WH-XB910N Extra Bass Noise Cancelling Headphones,Sony,12990,4.4,18000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony WH-CH520 Wireless Headphones,Sony,5990,4.4,12000,50,Bluetooth,On-ear,None,Yes,5.2,No,30,USB-C,1
+Sony MDR-ZX310AP Wired Headphones,Sony,1890,4.2,25000,0,Wired,On-ear,None,Yes,0,No,30,3.5mm,1
+Sony WH-H910N Wireless Noise Cancelling Headphones,Sony,19990,4.4,8000,35,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony MDR-7506 Professional Large Diaphragm Headphones,Sony,8990,4.6,12000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+Sony WH-XB700 Extra Bass Bluetooth Headphones,Sony,7990,4.3,14000,30,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+JBL Tune 510BT Wireless On-Ear Headphones,JBL,2299,4.2,34000,40,Bluetooth,On-ear,None,Yes,5.0,No,32,Micro-USB,1
+JBL Tune 520BT Wireless On-Ear Headphones,JBL,2499,4.2,15000,57,Bluetooth,On-ear,None,Yes,5.3,No,32,USB-C,1
+JBL Tune 660NC Wireless Noise Cancelling,JBL,5999,4.3,18000,44,Bluetooth,On-ear,ANC,Yes,5.0,No,32,USB-C,1
+JBL Tune 760NC Wireless Over-Ear Noise Cancelling,JBL,6999,4.3,22000,35,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+JBL Tune 770NC Wireless Adaptive Noise Cancelling,JBL,7499,4.3,8000,70,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+JBL Live 460NC Wireless On-Ear Noise Cancelling,JBL,7999,4.3,12000,50,Bluetooth,On-ear,ANC,Yes,5.0,No,32,USB-C,1
+JBL Live 660NC Wireless Over-Ear Noise Cancelling,JBL,11999,4.4,9000,50,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+JBL Live 770NC True Adaptive Noise Cancelling,JBL,13999,4.4,5000,65,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+JBL Club 950NC Wireless Over-Ear Noise Cancelling,JBL,16999,4.4,3500,55,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+JBL Quantum 100 Wired Gaming Headset,JBL,2499,4.2,20000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+JBL Quantum 200 Wired Gaming Headset,JBL,3499,4.2,8000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+JBL Tune 500 Wired On-Ear Headphones,JBL,1299,4.1,18000,0,Wired,On-ear,None,Yes,0,No,32,3.5mm,1
+JBL Tune 500BT Wireless On-Ear Headphones,JBL,2499,4.1,25000,16,Bluetooth,On-ear,None,Yes,4.0,No,32,Micro-USB,1
+Sennheiser HD 450BT Wireless Headphones,Sennheiser,7490,4.4,8500,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,38,USB-C,2
+Sennheiser MOMENTUM 4 Wireless Headphones,Sennheiser,34990,4.6,3500,60,Bluetooth,Over-ear,ANC,Yes,5.2,No,42,USB-C,2
+Sennheiser ACCENTUM Wireless Headphones,Sennheiser,14990,4.5,2500,50,Bluetooth,Over-ear,None,Yes,5.2,No,38,USB-C,2
+Sennheiser HD 350BT Wireless Headphones,Sennheiser,5990,4.3,6500,30,Bluetooth,Over-ear,None,Yes,5.0,No,38,USB-C,2
+Sennheiser HD 458BT Wireless Headphones,Sennheiser,9490,4.4,5000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,38,USB-C,2
+Sennheiser HD 599 Open Back Around Ear Headphones,Sennheiser,19990,4.5,4000,0,Wired,Over-ear,None,Yes,0,No,38,3.5mm,2
+Sennheiser HD 560S Over-Ear Audiophile Headphones,Sennheiser,14990,4.5,3000,0,Wired,Over-ear,None,No,0,No,38,3.5mm,2
+Sennheiser HD 206 Closed Back Over Ear Headphones,Sennheiser,2490,4.2,15000,0,Wired,Over-ear,None,No,0,No,30,3.5mm,2
+Sennheiser PC 8.2 USB Stereo Headset,Sennheiser,2990,4.1,10000,0,Wired,Over-ear,None,Yes,0,No,30,USB-A,2
+Beats Studio Pro Wireless Headphones,Beats,32990,4.5,5000,40,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Beats Studio3 Wireless Noise Cancelling,Beats,24999,4.4,8000,22,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Beats Solo3 Wireless On-Ear Headphones,Beats,19999,4.3,12000,40,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Beats Solo Pro Wireless Noise Cancelling,Beats,21999,4.3,6500,22,Bluetooth,On-ear,ANC,Yes,5.0,No,40,Lightning,1
+Beats EP Wired On-Ear Headphones,Beats,5999,4.1,9000,0,Wired,On-ear,None,Yes,0,No,40,3.5mm,1
+Bose QuietComfort 45 Bluetooth Headphones,Bose,29990,4.6,15000,24,Bluetooth,Over-ear,ANC,Yes,5.1,No,40,USB-C,1
+Bose QuietComfort Ultra Headphones,Bose,39990,4.6,3500,24,Bluetooth,Over-ear,ANC,Yes,5.3,No,35,USB-C,1
+Bose Noise Cancelling Headphones 700,Bose,32990,4.5,8000,20,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Bose QuietComfort 35 II Wireless Headphones,Bose,22990,4.5,25000,20,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Bose SoundLink Around-Ear Wireless II,Bose,14990,4.4,6000,15,Bluetooth,Over-ear,None,Yes,4.1,No,40,Micro-USB,1
+Bose SoundLink Headphones II,Bose,15990,4.4,4500,15,Bluetooth,Over-ear,None,Yes,4.0,No,40,Micro-USB,1
+Bose SoundTrue Around-Ear Headphones II,Bose,9990,4.3,3000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+Apple AirPods Max,Apple,54900,4.5,8000,20,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Lightning,1
+Skullcandy Riff Wireless 2 On-Ear Headphones,Skullcandy,2999,4.1,12000,34,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Skullcandy Hesh 3 Wireless Over-Ear Headphones,Skullcandy,3999,4.1,8000,22,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Skullcandy Venue Wireless ANC Over-Ear,Skullcandy,6999,4.2,5000,24,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Skullcandy Crusher Evo Sensory Bass,Skullcandy,10999,4.3,4000,40,Bluetooth,Over-ear,None,Yes,5.0,No,40,USB-C,1
+Skullcandy Hesh ANC Wireless Over-Ear,Skullcandy,7999,4.2,3500,22,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Skullcandy Riff Wired On-Ear Headphones,Skullcandy,1299,3.9,9000,0,Wired,On-ear,None,Yes,0,No,40,3.5mm,1
+Marshall Major IV On-Ear Bluetooth Headphones,Marshall,11999,4.4,7000,80,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Marshall Mid ANC Wireless Headphones,Marshall,19999,4.3,3000,20,Bluetooth,On-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Marshall Monitor II ANC Wireless Headphones,Marshall,19999,4.3,2500,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Marshall Major III Bluetooth Headphones,Marshall,8999,4.3,10000,30,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Marshall Major III Wired Headphones,Marshall,5999,4.3,8000,0,Wired,On-ear,None,Yes,0,No,40,3.5mm,1
+Anker Soundcore Life Q35 Noise Cancelling,Anker,5999,4.4,15000,40,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Anker Soundcore Life Q45 Hybrid ANC,Anker,7999,4.4,8000,50,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Anker Soundcore Life Q30 Hybrid ANC,Anker,4999,4.3,22000,40,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Anker Soundcore Life Q20 Hybrid ANC,Anker,3499,4.2,30000,40,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Anker Soundcore Life 2 Neo,Anker,2499,4.1,18000,30,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Anker Soundcore Life Q10 Wireless,Anker,2999,4.1,20000,60,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Zebronics Zeb-Duke1 Bluetooth Headphones,Zebronics,699,3.8,25000,16,Bluetooth,On-ear,None,Yes,4.1,No,40,Micro-USB,1
+Zebronics Zeb-Nirvana Extra Bass,Zebronics,799,3.7,18000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Zebronics Zeb-Blaze Wireless,Zebronics,999,3.8,15000,18,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Zebronics Zeb-Orion Wired Headphone,Zebronics,499,3.7,12000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+Zebronics Zeb-Duke Wireless Headphone,Zebronics,599,3.8,22000,8,Bluetooth,On-ear,None,Yes,4.1,No,40,Micro-USB,1
+Zebronics Zeb-Storm Wired USB Gaming Headset,Zebronics,799,3.8,14000,0,Wired,Over-ear,None,Yes,0,No,40,USB-A,1
+Noise One Wireless Over Ear Headphones,Noise,1999,4.0,18000,34,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Noise Flair Wireless Headphones,Noise,1799,3.9,12000,30,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Noise Tune Pro Wireless On-Ear,Noise,2499,4.0,8000,34,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Noise HyperX Fusion ANC Wireless,Noise,3499,4.1,5000,60,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+PTron Soundster Bluetooth Headphones,PTron,799,3.7,20000,8,Bluetooth,On-ear,None,Yes,4.1,No,40,Micro-USB,1
+PTron Bassbud Bluetooth Headphones,PTron,999,3.8,15000,15,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Portronics Muffs M2 Bluetooth Headphone,Portronics,1299,3.9,9000,15,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Portronics Muffs N2 Wireless Headphone,Portronics,1499,4.0,6000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Mivi Collar Flash Bluetooth Headphones,Mivi,999,4.0,12000,15,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Bassheads 900 Wired Headphone,boAt,799,4.0,35000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+boAt Bassheads 950 Wired Headphone,boAt,999,4.1,28000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+boAt Bassheads 220 Wired Headphone,boAt,599,3.9,25000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+boAt Bassheads 100 Wired Headphone,boAt,499,3.8,22000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+boAt Bassheads 1000 Wired Headphone,boAt,1099,4.1,18000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+Philips Audio SHL3075 Wireless Headphone,Philips,2990,4.1,8000,12,Bluetooth,On-ear,None,Yes,5.0,No,32,Micro-USB,1
+Philips PH805 Wireless ANC Headphones,Philips,7990,4.3,5000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Philips Audio TAPH802 Bluetooth Headphones,Philips,3990,4.1,6000,30,Bluetooth,On-ear,None,Yes,5.0,No,32,Micro-USB,1
+Philips SHB3075 Bluetooth Wireless,Philips,2490,4.0,10000,12,Bluetooth,On-ear,None,Yes,4.1,No,32,Micro-USB,1
+Philips Audio TAPH805 Wireless ANC,Philips,8990,4.3,4000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Audio-Technica ATH-M20X Professional Headphones,Audio-Technica,4990,4.5,8000,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+Audio-Technica ATH-M40X Professional Headphones,Audio-Technica,7990,4.5,6000,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+Audio-Technica ATH-M50X Professional Headphones,Audio-Technica,12990,4.7,10000,0,Wired,Over-ear,None,No,0,No,45,3.5mm,2
+Audio-Technica ATH-M70X Professional Headphones,Audio-Technica,19990,4.6,2500,0,Wired,Over-ear,None,No,0,No,45,3.5mm,2
+Audio-Technica ATH-M50XBT2 Wireless Over-Ear,Audio-Technica,16990,4.6,3000,50,Bluetooth,Over-ear,None,Yes,5.0,No,45,USB-C,2
+Audio-Technica ATH-ANC700BT Noise Cancelling,Audio-Technica,12990,4.4,2000,25,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Audio-Technica ATH-SR50BT Wireless Over-Ear,Audio-Technica,10990,4.4,1500,38,Bluetooth,Over-ear,None,Yes,5.0,No,40,USB-C,2
+HyperX Cloud Stinger Wired Gaming Headset,HyperX,4999,4.4,22000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+HyperX Cloud II Wireless Gaming Headset,HyperX,10999,4.5,15000,30,Bluetooth,Over-ear,None,Yes,0,No,53,USB-A,2
+HyperX Cloud Alpha Wired Gaming Headset,HyperX,8999,4.5,18000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+HyperX Cloud III Wireless Gaming Headset,HyperX,13999,4.5,5000,120,Bluetooth,Over-ear,None,Yes,0,No,53,USB-C,2
+HyperX Cloud Core Wireless Gaming Headset,HyperX,8999,4.3,8000,20,Bluetooth,Over-ear,None,Yes,0,No,40,USB-C,2
+SteelSeries Arctis 1 Wireless Gaming Headset,SteelSeries,8999,4.2,6000,20,Bluetooth,Over-ear,None,Yes,0,No,40,USB-C,2
+SteelSeries Arctis 7P Wireless Gaming Headset,SteelSeries,14999,4.4,4000,24,Bluetooth,Over-ear,None,Yes,0,No,40,USB-C,2
+SteelSeries Arctis Nova 1 Wired Gaming Headset,SteelSeries,6999,4.3,5000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,2
+SteelSeries Arctis Nova 3 Wired Gaming Headset,SteelSeries,8999,4.3,3000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,2
+Razer Kraken X Wired Gaming Headset,Razer,3999,4.2,12000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+Razer Kraken V3 HyperSense Wired Gaming,Razer,8999,4.3,5000,0,Wired,Over-ear,None,Yes,0,No,50,USB-A,1
+Razer BlackShark V2 X Wired Gaming Headset,Razer,4999,4.3,10000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,1
+Razer Opus Wireless ANC Headphones,Razer,15999,4.4,3000,25,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Razer Opus X Wireless ANC Headphones,Razer,9999,4.3,4000,40,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Corsair HS60 Haptic Stereo Gaming Headset,Corsair,10999,4.3,4000,0,Wired,Over-ear,None,Yes,0,No,50,USB-A,2
+Corsair HS80 RGB Wireless Gaming Headset,Corsair,13999,4.4,3000,60,Bluetooth,Over-ear,None,Yes,0,No,50,USB-A,2
+Corsair Virtuoso RGB Wireless Gaming Headset,Corsair,18999,4.4,2500,20,Bluetooth,Over-ear,None,Yes,0,No,50,USB-C,2
+Logitech G535 Lightspeed Wireless Gaming Headset,Logitech,8999,4.3,5000,33,Bluetooth,Over-ear,None,Yes,0,No,40,Micro-USB,2
+Logitech G432 Wired Gaming Headset,Logitech,5999,4.2,8000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+Logitech G733 Lightspeed Wireless RGB,Logitech,10999,4.4,4000,29,Bluetooth,Over-ear,None,Yes,0,No,40,USB-A,2
+Logitech G Pro X Wireless Lightspeed Gaming,Logitech,14999,4.4,3500,20,Bluetooth,Over-ear,None,Yes,0,No,50,Micro-USB,2
+boAt Rockerz 370 Wireless Headset On Ear,boAt,1099,3.9,20000,8,Bluetooth,On-ear,None,Yes,4.1,No,40,Micro-USB,1
+One Plus Bullets Z2 ANC Over-Ear Headphones,OnePlus,5999,4.2,8000,56,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+OnePlus Nord Over-Ear Headphones,OnePlus,3999,4.1,12000,30,Bluetooth,Over-ear,None,Yes,5.0,No,40,USB-C,1
+Realme Cobud Air Pro,Realme,2999,4.0,15000,20,Bluetooth,On-ear,ANC,Yes,5.2,No,40,USB-C,1
+Realme Cobud Neo 2T Wireless,Realme,2499,3.9,10000,30,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+Mi Super Bass Wireless Headphones,Xiaomi,1799,4.1,28000,20,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Xiaomi HiFi Bluetooth Headset,Xiaomi,2499,4.1,12000,30,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+Xiaomi Redmi SonicBass Wireless Headphones,Xiaomi,1399,3.9,18000,20,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Samsung Galaxy Buds2 Pro Over Ear,Samsung,8999,4.3,10000,38,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Samsung Galaxy Buds Live,Samsung,5999,4.1,15000,8,Bluetooth,In-ear,ANC,Yes,5.0,No,12,USB-C,1
+Jabra Evolve2 55 Wireless Headset,Jabra,24999,4.5,3000,36,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Jabra Evolve2 85 Wireless Headset,Jabra,34999,4.5,1500,37,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Jabra Move Style Wireless Headset,Jabra,8999,4.2,4000,14,Bluetooth,On-ear,None,Yes,5.0,No,32,Micro-USB,2
+Jabra Evolve 65 Wireless Headset,Jabra,16999,4.3,2500,14,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,2
+Plantronics Voyager 8200 UC Wireless Headset,Plantronics,22990,4.4,2000,24,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Plantronics Voyager Focus 2 UC Wireless,Plantronics,18990,4.4,1800,19,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Plantronics BackBeat Pro 2 Wireless ANC,Plantronics,12990,4.3,2200,24,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,2
+Beyerdynamic DT 240 PRO Closed Back Headphones,Beyerdynamic,8990,4.5,2000,0,Wired,Over-ear,None,No,0,No,45,3.5mm,2
+Beyerdynamic DT 770 PRO Closed Studio Headphones,Beyerdynamic,14990,4.7,5000,0,Wired,Over-ear,None,No,0,No,45,3.5mm,2
+Beyerdynamic DT 990 PRO Open Studio Headphones,Beyerdynamic,12990,4.6,4000,0,Wired,Over-ear,None,No,0,No,45,3.5mm,2
+Beyerdynamic DT 700 PRO X Closed Back,Beyerdynamic,22990,4.7,1500,0,Wired,Over-ear,None,No,0,No,45,3.5mm,2
+AKG K72 Over-Ear Studio Headphones,AKG,3990,4.4,5000,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+AKG K92 Over-Ear Studio Headphones,AKG,4990,4.4,4000,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+AKG K52 Over-Ear Studio Headphones,AKG,2990,4.3,6000,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+AKG K371 Over-Ear Studio Headphones,AKG,9990,4.6,3000,0,Wired,Over-ear,None,No,0,No,50,3.5mm,2
+AKG K371BT Bluetooth Over-Ear Studio,AKG,11990,4.5,2000,40,Bluetooth,Over-ear,None,Yes,5.0,No,50,USB-C,2
+Focal Listen Wireless Headphones,Focal,19990,4.5,500,20,Bluetooth,Over-ear,None,Yes,4.0,No,40,Micro-USB,2
+Shure AONIC 50 Wireless Noise Cancelling,Shure,32990,4.6,800,20,Bluetooth,Over-ear,ANC,Yes,5.0,No,50,USB-C,2
+Shure AONIC 40 Wireless Noise Cancelling,Shure,22990,4.5,600,25,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Shure SRH1540 Premium Closed-Back Headphones,Shure,39990,4.6,300,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+V-MODA Crossfade 2 Wireless Codex Edition,V-MODA,22990,4.4,500,14,Bluetooth,Over-ear,None,Yes,4.1,No,50,Micro-USB,2
+boAt Nirvana 561 ANC Over Ear Headphones,boAt,2499,4.0,15000,45,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 558 Bluetooth On Ear,boAt,1399,4.0,18000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Rockerz 525 Bluetooth Headphones,boAt,1199,4.0,16000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Sony WH-CH510 Wireless Bluetooth Headphones,Sony,2990,4.2,22000,35,Bluetooth,On-ear,None,Yes,5.0,No,30,Micro-USB,1
+Sony MDR-XB450 Wired Extra Bass Headphone,Sony,1990,4.1,20000,0,Wired,On-ear,None,Yes,0,No,30,3.5mm,1
+JBL Tune 230NC TWS True Wireless Earbuds,JBL,3999,4.2,18000,40,Bluetooth,In-ear,ANC,Yes,5.2,No,10,USB-C,1
+JBL Tune 125TWS True Wireless Earbuds,JBL,2499,4.1,25000,8,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+boAt Airdopes 141 TWS Earbuds,boAt,999,4.0,55000,42,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+boAt Airdopes 161 TWS Earbuds,boAt,1299,4.1,35000,8,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+boAt Airdopes 441 TWS Earbuds,boAt,1999,4.1,22000,6,Bluetooth,In-ear,ENC,Yes,5.0,Yes,8,USB-C,1
+Sony WF-1000XM5 True Wireless Noise Cancelling,Sony,19990,4.6,8000,8,Bluetooth,In-ear,ANC,Yes,5.3,Yes,8.4,USB-C,1
+Sony WF-1000XM4 True Wireless Noise Cancelling,Sony,16990,4.5,15000,8,Bluetooth,In-ear,ANC,Yes,5.2,Yes,6,USB-C,1
+Sony WF-C700N True Wireless Earbuds,Sony,10990,4.4,6000,10,Bluetooth,In-ear,ANC,Yes,5.2,Yes,5.5,USB-C,1
+Anker Soundcore Liberty 4 NC Earbuds,Anker,8999,4.3,10000,10,Bluetooth,In-ear,ANC,Yes,5.3,Yes,10,USB-C,1
+Anker Soundcore Life P3i Earbuds,Anker,3999,4.2,15000,10,Bluetooth,In-ear,ANC,Yes,5.0,Yes,11,USB-C,1
+Nothing Ear 2 True Wireless Earphones,Nothing,8999,4.3,8000,6.3,Bluetooth,In-ear,ANC,Yes,5.3,Yes,11.6,USB-C,1
+Nothing Ear 1 True Wireless Earphones,Nothing,5999,4.2,15000,5.7,Bluetooth,In-ear,ANC,Yes,5.2,Yes,11.6,USB-C,1
+Nothing CMF Buds Pro TWS Earphones,Nothing,2799,4.1,20000,38,Bluetooth,In-ear,ANC,Yes,5.3,Yes,13,USB-C,1
+Noise Buds VS104 Pro Truly Wireless,Noise,1499,4.0,20000,50,Bluetooth,In-ear,ANC,Yes,5.1,Yes,13,USB-C,1
+Noise Buds Smart TWS Earphones,Noise,1299,3.9,18000,24,Bluetooth,In-ear,ENC,Yes,5.1,Yes,10,USB-C,1
+Realme Buds Air 5 Pro TWS Earphones,Realme,4999,4.1,12000,10,Bluetooth,In-ear,ANC,Yes,5.3,Yes,11,USB-C,1
+Realme Buds Air 3 TWS Earphones,Realme,2999,4.0,15000,30,Bluetooth,In-ear,ANC,Yes,5.2,Yes,10,USB-C,1
+OnePlus Buds 3 TWS Earphones,OnePlus,4499,4.3,10000,44,Bluetooth,In-ear,ANC,Yes,5.3,Yes,12.4,USB-C,1
+OnePlus Buds Pro 2 TWS Earphones,OnePlus,8999,4.4,6000,39,Bluetooth,In-ear,ANC,Yes,5.3,Yes,11,USB-C,1
+boAt Rockerz 255 Pro Plus Sports Wireless,boAt,1099,4.0,30000,60,Bluetooth,In-ear,None,Yes,5.0,Yes,10,Micro-USB,1
+Sennheiser CX True Wireless Earbuds,Sennheiser,7990,4.3,5000,27,Bluetooth,In-ear,None,Yes,5.2,Yes,7,USB-C,2
+Sennheiser MOMENTUM True Wireless 3,Sennheiser,19990,4.5,3000,28,Bluetooth,In-ear,ANC,Yes,5.2,Yes,7,USB-C,2
+Sennheiser IE 200 Wired In-Ear Headphones,Sennheiser,9990,4.5,1500,0,Wired,In-ear,None,No,0,No,7,3.5mm,2
+Sennheiser IE 300 Wired In-Ear Headphones,Sennheiser,22990,4.6,800,0,Wired,In-ear,None,No,0,No,7,3.5mm,2
+Audio-Technica ATH-CKS50TW True Wireless,Audio-Technica,9990,4.4,2000,15,Bluetooth,In-ear,ANC,Yes,5.0,Yes,9,USB-C,2
+JBL Wave 300TWS True Wireless,JBL,2999,4.1,15000,40,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+JBL Free 2 TWS True Wireless,JBL,3499,4.1,8000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,5.8,USB-C,1
+boAt Bassheads 102 Wired Earphones,boAt,249,3.8,45000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+boAt Bassheads 103 Wired Earphones,boAt,299,3.9,38000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+boAt BassHeads 182 Wired Earphone,boAt,399,3.9,30000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+Sony MDR-EX155 In-Ear Wired Earphones,Sony,699,4.0,20000,0,Wired,In-ear,None,Yes,0,No,9,3.5mm,1
+Sony MDR-EX255AP In-Ear Wired Earphones,Sony,1290,4.1,15000,0,Wired,In-ear,None,Yes,0,No,9,3.5mm,1
+Noise Shots Neo 2 TWS Earphones,Noise,999,3.8,25000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+PTron Bassbuds Evo V2 TWS Earbuds,PTron,599,3.6,20000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,8,Micro-USB,1
+Zebronics Zeb-Sound Bomb S1 Pro TWS,Zebronics,699,3.7,18000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,8,Micro-USB,1
+Mivi DuoPods M40 TWS Earphones,Mivi,799,3.8,15000,24,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+Portronics Muffs O Wireless On-Ear,Portronics,1299,3.8,8000,16,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Samsung Galaxy Buds2 True Wireless Earbuds,Samsung,5999,4.2,12000,29,Bluetooth,In-ear,ANC,Yes,5.2,Yes,11,USB-C,1
+Samsung Galaxy Buds FE True Wireless Earbuds,Samsung,4499,4.1,8000,30,Bluetooth,In-ear,ANC,Yes,5.0,Yes,11,USB-C,1
+Apple EarPods USB-C Earphones,Apple,2000,4.2,10000,0,Wired,In-ear,None,Yes,0,No,14.4,USB-C,1
+Apple EarPods with 3.5mm Headphone Plug,Apple,1900,4.1,15000,0,Wired,In-ear,None,Yes,0,No,14.4,3.5mm,1
+Jabra Elite 4 Active True Wireless Earbuds,Jabra,8999,4.4,5000,28,Bluetooth,In-ear,ANC,Yes,5.2,Yes,6,USB-C,2
+Jabra Elite 85t True Wireless Earbuds,Jabra,15999,4.4,4000,25,Bluetooth,In-ear,ANC,Yes,5.1,Yes,12,USB-C,2
+Jabra Elite Active 65t Wireless Earbuds,Jabra,10999,4.3,3500,15,Bluetooth,In-ear,ANC,Yes,5.0,No,6,USB-C,2
+Bose QuietComfort Earbuds II,Bose,24990,4.5,4000,24,Bluetooth,In-ear,ANC,Yes,5.1,Yes,8.5,USB-C,1
+Bose Sport Earbuds True Wireless,Bose,19990,4.4,3000,15,Bluetooth,In-ear,None,Yes,5.1,Yes,5.1,USB-C,1
+boAt Airdopes 621 ANC TWS Earbuds,boAt,2499,4.1,15000,36,Bluetooth,In-ear,ANC,Yes,5.1,Yes,13,USB-C,1
+boAt Airdopes 141 Gen2 TWS Earbuds,boAt,1199,4.0,30000,40,Bluetooth,In-ear,None,Yes,5.3,Yes,8,USB-C,1
+Nothing Ear Open True Wireless Earphones,Nothing,11999,4.2,5000,30,Bluetooth,In-ear,None,Yes,5.3,No,14,USB-C,1
+Skullcandy Push Active True Wireless,Skullcandy,3999,4.1,6000,44,Bluetooth,In-ear,None,Yes,5.2,Yes,8,USB-C,1
+Skullcandy Indy ANC True Wireless,Skullcandy,6999,4.2,4000,32,Bluetooth,In-ear,ANC,Yes,5.0,Yes,8,USB-C,1
+boAt Rockerz 333 Wireless Neckband,boAt,799,3.9,30000,8,Bluetooth,In-ear,None,Yes,5.0,No,10,Micro-USB,1
+boAt Rockerz 255 Wireless Neckband,boAt,899,4.0,25000,8,Bluetooth,In-ear,None,Yes,5.0,No,10,Micro-USB,1
+Sony WI-C200 Wireless Neck-Band Headphones,Sony,1990,4.1,18000,15,Bluetooth,In-ear,None,Yes,5.0,No,9,Micro-USB,1
+Sony WI-XB400 Wireless Extra Bass Neckband,Sony,2990,4.1,10000,15,Bluetooth,In-ear,None,Yes,4.1,No,12,Micro-USB,1
+JBL Reflect Flow Pro Wireless Sports,JBL,8999,4.3,6000,30,Bluetooth,In-ear,ANC,Yes,5.0,Yes,6.8,USB-C,1
+Anker Soundcore A20i TWS Earbuds,Anker,1999,4.1,15000,36,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+Anker Soundcore Life P2 Mini TWS,Anker,2999,4.2,12000,32,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+boAt Airdopes 131 TWS Earbuds,boAt,799,3.9,40000,42,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+Noise Buds Connect 2 TWS Earbuds,Noise,1499,3.9,18000,50,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+boAt Nirvana Ion ANC Over-Ear Headphones,boAt,3999,4.2,8000,40,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Sony WH-RF400 RF Wireless Headphones,Sony,6990,4.1,3000,20,Both,Over-ear,None,No,0,No,30,USB-C,1
+Philips Audio SHL3165 Wireless On-Ear,Philips,1990,4.0,8000,12,Bluetooth,On-ear,None,Yes,5.0,No,32,Micro-USB,1
+Zebronics Zeb-Rover Wireless Headphone,Zebronics,1299,3.9,10000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Rockerz 460 Bluetooth On Ear,boAt,1499,4.0,15000,40,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Razer Hammerhead HyperSpeed TWS Earbuds,Razer,7999,4.2,5000,30,Bluetooth,In-ear,ANC,Yes,5.2,Yes,10,USB-C,1
+Corsair HS35 Stereo Wired Gaming Headset,Corsair,4999,4.2,8000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+Logitech H390 USB Wired Headset,Logitech,2495,4.1,15000,0,Wired,Over-ear,None,Yes,0,No,40,USB-A,2
+Logitech H800 Wireless Headset,Logitech,7495,4.2,5000,14,Bluetooth,Over-ear,None,Yes,2.4,No,40,Micro-USB,2
+Beyerdynamic MMX 300 Pro Gaming Headset,Beyerdynamic,24990,4.6,500,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,2
+Focal Bathys Wireless ANC Headphones,Focal,69990,4.6,200,30,Bluetooth,Over-ear,ANC,Yes,5.1,No,40,USB-C,2
+Audeze Penrose Wireless Gaming Headset,Audeze,34990,4.5,300,15,Bluetooth,Over-ear,None,Yes,0,No,100,USB-C,2
+Hifiman Sundara Planar Magnetic Headphones,Hifiman,29990,4.6,400,0,Wired,Over-ear,None,No,0,No,0,3.5mm,2
+Hifiman HE400SE Stealth Planar Magnetic,Hifiman,14990,4.5,600,0,Wired,Over-ear,None,No,0,No,0,3.5mm,2
+Meze Audio 99 Classics Walnut Silver,Meze,24990,4.6,300,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+1More SonoFlow SE Wireless Headphones,1More,5999,4.3,3000,70,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+1More SonoFlow Wireless Headphones,1More,8999,4.4,2000,70,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Bassheads 102 Wired Earphones 10mm,boAt,349,3.9,40000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+Noise Shots X1 Neo TWS Earbuds,Noise,1799,4.0,15000,25,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+PTron Bassbuds Pro X TWS Earbuds,PTron,699,3.7,18000,32,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+Zebronics Zeb-Raga Stereo Wired Headphone,Zebronics,299,3.6,20000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+Mivi DuoPods M50 Wireless TWS Earbuds,Mivi,999,3.9,12000,50,Bluetooth,In-ear,None,Yes,5.0,Yes,13,USB-C,1
+boAt Airdopes 191G Gaming TWS Earbuds,boAt,1299,4.0,20000,20,Bluetooth,In-ear,None,Yes,5.3,Yes,10,USB-C,1
+Nothing CMF Buds TWS Earphones,Nothing,1999,4.1,15000,36,Bluetooth,In-ear,None,Yes,5.3,Yes,12,USB-C,1
+boAt Rockerz 460 Pro Wireless,boAt,1799,4.1,10000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+boAt Nirvana 751 ANC Bluetooth Over-Ear,boAt,3999,4.2,8000,65,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony MDR-XB55AP Extra Bass In-Ear Earphones,Sony,1290,4.1,18000,0,Wired,In-ear,None,Yes,0,No,12,3.5mm,1
+JBL Tune 215BT Wireless In-Ear,JBL,2299,4.1,12000,10,Bluetooth,In-ear,None,Yes,5.0,No,8.6,Micro-USB,1
+Anker Soundcore Spirit X2 Sport Wireless,Anker,3999,4.2,8000,12,Bluetooth,In-ear,None,Yes,5.0,Yes,10.8,Micro-USB,1
+Skullcandy Indy TWS In-Ear Earbuds,Skullcandy,3499,4.0,8000,30,Bluetooth,In-ear,None,Yes,5.0,Yes,6,USB-C,1
+Marshall Mode II True Wireless Earbuds,Marshall,14999,4.3,2000,25,Bluetooth,In-ear,None,Yes,5.0,Yes,5.5,USB-C,1
+Marshall Minor IV True Wireless,Marshall,9999,4.3,3000,25,Bluetooth,In-ear,None,Yes,5.0,Yes,5.5,USB-C,1
+boAt Airdopes 441 Pro TWS Earbuds,boAt,2199,4.1,12000,42,Bluetooth,In-ear,ENC,Yes,5.1,Yes,13,USB-C,1
+Noise Buds VS303 TWS Earbuds,Noise,1199,3.9,15000,50,Bluetooth,In-ear,ENC,Yes,5.1,Yes,13,USB-C,1
+Realme Buds T110 TWS Earbuds,Realme,1499,3.9,12000,38,Bluetooth,In-ear,None,Yes,5.3,Yes,10,USB-C,1
+Realme Buds Air 5 TWS Earbuds,Realme,3999,4.1,8000,38,Bluetooth,In-ear,ANC,Yes,5.3,Yes,10,USB-C,1
+OnePlus Buds 3i TWS Earbuds,OnePlus,2499,4.1,10000,44,Bluetooth,In-ear,None,Yes,5.3,Yes,12.4,USB-C,1
+Samsung Galaxy Buds3 TWS Earbuds,Samsung,8999,4.3,6000,30,Bluetooth,In-ear,ANC,Yes,5.4,Yes,10.5,USB-C,1
+boAt Bassheads 900 Pro Wired Headphone,boAt,1299,4.1,10000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+Zebronics Zeb-Fate Wireless Headphone,Zebronics,999,3.8,10000,15,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Portronics Muffs P Wireless Headphones,Portronics,1799,3.9,5000,20,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Noise Flair Pro Wireless Headphones,Noise,2999,4.1,6000,40,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 668 Wireless Headphones,boAt,2499,4.1,8000,40,Bluetooth,Over-ear,None,Yes,5.0,No,40,USB-C,1
+Sony MDR-XB950N1 Noise Cancelling Headphones,Sony,10990,4.3,8000,22,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+JBL Tune 710BT Wireless Over-Ear,JBL,4999,4.2,10000,50,Bluetooth,Over-ear,None,Yes,5.0,No,32,USB-C,1
+Anker Soundcore Life Q10i Wireless,Anker,3499,4.2,8000,60,Bluetooth,Over-ear,None,Yes,5.0,No,40,USB-C,1
+HyperX Cloud Alpha Wireless Gaming,HyperX,16999,4.5,4000,300,Bluetooth,Over-ear,None,Yes,0,No,50,USB-C,2
+Razer Barracuda X Wireless Gaming Headset,Razer,7999,4.3,5000,50,Bluetooth,Over-ear,None,Yes,2.4,No,40,USB-C,1
+Corsair HS65 Surround Wired Gaming,Corsair,7999,4.3,5000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+SteelSeries Arctis Nova Pro Wireless,SteelSeries,25999,4.5,2000,22,Bluetooth,Over-ear,ANC,Yes,0,No,40,USB-C,2
+Logitech G Pro X 2 Lightspeed Gaming,Logitech,19999,4.4,2500,50,Bluetooth,Over-ear,None,Yes,0,No,50,USB-C,2
+boAt Rockerz 550 Extra Bass Wireless,boAt,1599,4.0,22000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Noise HyperX Fusion ANC On-Ear,Noise,2999,4.0,5000,45,Bluetooth,On-ear,ANC,Yes,5.0,No,40,USB-C,1
+PTron Soundster Arc Wireless Headphone,PTron,1299,3.8,8000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Zebronics Zeb-Storm Pro Wired Gaming,Zebronics,1299,3.9,8000,0,Wired,Over-ear,None,Yes,0,No,40,USB-A,1
+boAt Airdopes 583 ANC TWS Earbuds,boAt,2999,4.1,10000,50,Bluetooth,In-ear,ANC,Yes,5.3,Yes,13,USB-C,1
+Sony WF-C500 True Wireless Earbuds,Sony,5990,4.2,8000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,5.8,USB-C,1
+Nothing Ear A True Wireless Earphones,Nothing,5999,4.2,8000,42.5,Bluetooth,In-ear,ANC,Yes,5.3,Yes,11,USB-C,1
+Anker Soundcore P40i TWS Earbuds ANC,Anker,4999,4.3,8000,60,Bluetooth,In-ear,ANC,Yes,5.3,Yes,11,USB-C,1
+boAt Airdopes 161 Pro TWS Earbuds,boAt,1499,4.0,20000,50,Bluetooth,In-ear,ENC,Yes,5.3,Yes,13,USB-C,1
+Skullcandy Mod True Wireless Earbuds,Skullcandy,4999,4.1,5000,34,Bluetooth,In-ear,None,Yes,5.2,Yes,8,USB-C,1
+Jabra Elite 3 True Wireless Earbuds,Jabra,5999,4.3,5000,28,Bluetooth,In-ear,None,Yes,5.2,Yes,6,USB-C,2
+Marshall Motif ANC True Wireless,Marshall,13999,4.3,2000,20,Bluetooth,In-ear,ANC,Yes,5.2,Yes,5.5,USB-C,1
+Bose QuietComfort 20 Noise Cancelling,Bose,14990,4.4,3000,0,Wired,In-ear,ANC,Yes,0,No,8.5,3.5mm,1
+Sennheiser CX 300S In-Ear Headphone,Sennheiser,2990,4.3,8000,0,Wired,In-ear,None,Yes,0,No,7,3.5mm,2
+Sennheiser HD 25 Professional Headphones,Sennheiser,12990,4.6,3000,0,Wired,On-ear,None,No,0,No,25,3.5mm,2
+Audio-Technica ATH-CKD3TW True Wireless,Audio-Technica,7990,4.3,2000,24,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,2
+AKG N400 Active Noise Cancelling TWS,AKG,8990,4.3,2500,27,Bluetooth,In-ear,ANC,Yes,5.0,Yes,8,USB-C,2
+1More Fit SE Open Earbuds,1More,3999,4.2,3000,36,Bluetooth,In-ear,None,Yes,5.3,No,16.2,USB-C,1
+1More ComfoBuds Mini TWS Earbuds,1More,3499,4.2,3500,20,Bluetooth,In-ear,ANC,Yes,5.2,Yes,6,USB-C,1
+boAt Rockerz 255 F TWS Sports Neckband,boAt,1299,4.0,15000,45,Bluetooth,In-ear,None,Yes,5.1,Yes,10,USB-C,1
+Sony SRS-BT Neckband Wireless Earphones,Sony,2990,4.0,8000,15,Bluetooth,In-ear,None,Yes,5.0,No,9,USB-C,1
+Jabra Evolve 20 UC Stereo Headset,Jabra,5990,4.3,3000,0,Wired,Over-ear,None,Yes,0,No,32,USB-A,2
+Razer Hammerhead TWS Earbuds 2nd Gen,Razer,5999,4.2,5000,22,Bluetooth,In-ear,ANC,Yes,5.2,Yes,10,USB-C,1
+Corsair HS55 Surround Wired Gaming,Corsair,5999,4.2,5000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+SteelSeries Arctis 1 Wired Gaming Headset,SteelSeries,4999,4.2,8000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,2
+Logitech G935 Wireless DTS Headphone,Logitech,13995,4.3,3000,12,Bluetooth,Over-ear,None,Yes,0,No,50,USB-A,2
+boAt Airdopes 393ANC TWS Earbuds,boAt,1999,4.0,18000,50,Bluetooth,In-ear,ANC,Yes,5.3,Yes,10,USB-C,1
+Noise Buds Alpha TWS Earbuds,Noise,999,3.8,20000,24,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+PTron Basspods Pro 101 TWS Earbuds,PTron,799,3.7,15000,36,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+Zebronics Zeb-Sound Bomb Pro 1 TWS,Zebronics,799,3.7,15000,30,Bluetooth,In-ear,ENC,Yes,5.1,Yes,10,USB-C,1
+Mivi DuoPods F60 TWS Earbuds,Mivi,1299,4.0,8000,60,Bluetooth,In-ear,None,Yes,5.3,Yes,13,USB-C,1
+Portronics Harmonics Twins S9 TWS,Portronics,1499,3.9,8000,36,Bluetooth,In-ear,None,Yes,5.3,Yes,10,USB-C,1
+Realme Buds Air 6 TWS Earbuds,Realme,3499,4.1,10000,46,Bluetooth,In-ear,ANC,Yes,5.4,Yes,10,USB-C,1
+OnePlus Buds Pro 2R TWS Earbuds,OnePlus,4499,4.2,8000,39,Bluetooth,In-ear,ANC,Yes,5.3,Yes,11,USB-C,1
+boAt Airdopes 161 Gen3 TWS Earbuds,boAt,1399,4.0,25000,50,Bluetooth,In-ear,ENC,Yes,5.3,Yes,13,USB-C,1
+Nothing CMF Buds 2 TWS Earphones,Nothing,2299,4.1,10000,43,Bluetooth,In-ear,ANC,Yes,5.3,Yes,12,USB-C,1
+boAt Nirvana 525 ANC Over-Ear,boAt,4999,4.2,5000,45,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 471 ANC Bluetooth On-Ear,boAt,2999,4.1,8000,30,Bluetooth,On-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony WH-1000XM2 Wireless Noise Cancelling,Sony,13990,4.4,12000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+JBL Everest Elite 750NC Wireless ANC,JBL,15999,4.3,4000,25,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,Micro-USB,1
+Anker Soundcore Space Q45 Wireless ANC,Anker,8999,4.4,6000,65,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+HyperX Cloud Stinger 2 Wired Gaming,HyperX,5999,4.3,8000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,2
+Razer Kraken V3 X Wired Gaming Headset,Razer,6999,4.2,6000,0,Wired,Over-ear,None,Yes,0,No,50,USB-A,1
+SteelSeries Arctis 7 Wireless Gaming,SteelSeries,11999,4.4,5000,24,Bluetooth,Over-ear,None,Yes,0,No,40,USB-A,2
+Logitech G233 Prodigy Wired Gaming,Logitech,4495,4.2,8000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,2
+boAt Bassheads 1100 Wired Headphone,boAt,1199,4.1,15000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,1
+Sony MDR-ZX110 Wired Headphones,Sony,1290,4.0,20000,0,Wired,Over-ear,None,No,0,No,30,3.5mm,1
+JBL C300SI Wired On-Ear Headphones,JBL,999,4.0,22000,0,Wired,On-ear,None,Yes,0,No,32,3.5mm,1
+Sennheiser HD 400S Over-Ear Headphone,Sennheiser,4990,4.3,5000,0,Wired,Over-ear,None,Yes,0,No,32,3.5mm,2
+Marshall Acton Wireless Speaker Headphone,Marshall,7999,4.3,4000,30,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Beats Flex All-Day Wireless Earphones,Beats,5999,4.1,5000,12,Bluetooth,In-ear,None,Yes,5.0,No,8,USB-C,1
+boAt Rockerz 255 Pro Wireless In-Ear,boAt,999,3.9,28000,40,Bluetooth,In-ear,None,Yes,5.0,Yes,10,Micro-USB,1
+Noise Tune Pro 2 Wireless Headphones,Noise,3499,4.1,5000,50,Bluetooth,Over-ear,None,Yes,5.0,No,40,USB-C,1
+Zebronics Zeb-Duke 1 Wireless Headphone,Zebronics,799,3.8,12000,16,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+PTron Soundster Urban Wireless,PTron,999,3.7,10000,15,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Portronics Muffs Plus Wireless,Portronics,1499,3.9,6000,16,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Mivi Play Bluetooth Speaker Headphone,Mivi,799,3.8,8000,8,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Airdopes 118 TWS Earbuds,boAt,799,3.9,30000,36,Bluetooth,In-ear,None,Yes,5.3,Yes,10,USB-C,1
+Noise Buds Verve TWS Earphones,Noise,1299,4.0,10000,36,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+PTron Basspods Evo X2 TWS Earbuds,PTron,699,3.7,12000,36,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+Zebronics Zeb-Bluetooth TWS Earbuds,Zebronics,599,3.6,15000,24,Bluetooth,In-ear,None,Yes,5.0,Yes,8,Micro-USB,1
+Mivi DuoPods M80 TWS Earbuds,Mivi,1499,4.0,6000,80,Bluetooth,In-ear,None,Yes,5.3,Yes,13,USB-C,1
+Portronics Harmonics Twins Z2 TWS,Portronics,1799,4.0,5000,40,Bluetooth,In-ear,ENC,Yes,5.3,Yes,13,USB-C,1
+boAt Storm Wired USB Gaming Headset,boAt,999,3.9,20000,0,Wired,Over-ear,None,Yes,0,No,40,USB-A,1
+HyperX Cloud II Wired Gaming Headset,HyperX,8999,4.5,15000,0,Wired,Over-ear,None,Yes,0,No,53,USB-A,2
+Razer Blackshark V2 Wired Gaming,Razer,7999,4.4,8000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,1
+Corsair HS70 Pro Wireless Gaming,Corsair,9999,4.3,5000,16,Bluetooth,Over-ear,None,Yes,2.4,No,50,Micro-USB,2
+SteelSeries Arctis 3 Wired Gaming,SteelSeries,5999,4.2,8000,0,Wired,Over-ear,None,Yes,0,No,40,3.5mm,2
+Logitech G Pro Wired Gaming Headset,Logitech,7495,4.3,8000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+Beyerdynamic Custom One Pro Closed-Back,Beyerdynamic,18990,4.5,1000,0,Wired,Over-ear,None,No,0,No,50,3.5mm,2
+AKG Pro Audio K240 Studio Headphones,AKG,7990,4.5,3000,0,Wired,Over-ear,None,No,0,No,30,3.5mm,2
+Focal Listen Professional Closed-Back,Focal,22990,4.5,400,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+Shure SRH440A Professional Headphones,Shure,8990,4.5,1000,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+Hifiman Edition XS Planar Magnetic,Hifiman,44990,4.6,200,0,Wired,Over-ear,None,No,0,No,0,3.5mm,2
+Meze Audio 99 Neo Closed-Back Headphones,Meze,19990,4.5,300,0,Wired,Over-ear,None,No,0,No,40,3.5mm,2
+boAt Rockerz 668 Pro Wireless,boAt,2999,4.2,5000,45,Bluetooth,Over-ear,None,Yes,5.3,No,40,USB-C,1
+Sony WH-H800 Wireless Headphones,Sony,9990,4.3,5000,24,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+JBL Club One True Wireless ANC,JBL,22999,4.4,2000,45,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sennheiser MOMENTUM 3 Wireless ANC,Sennheiser,24990,4.5,3000,17,Bluetooth,Over-ear,ANC,Yes,5.0,No,42,USB-C,2
+Anker Soundcore Life Q35 Multi-Mode ANC,Anker,6499,4.3,10000,40,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Nothing Ear 1 Wireless Earphones V2,Nothing,6999,4.3,8000,34,Bluetooth,In-ear,ANC,Yes,5.2,Yes,11.6,USB-C,1
+boAt Airdopes 211 TWS Sports Earbuds,boAt,1499,4.0,15000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+Realme Buds Air 3 Neo TWS Earbuds,Realme,2499,4.0,10000,30,Bluetooth,In-ear,None,Yes,5.2,Yes,10,USB-C,1
+OnePlus Buds 2R TWS Earphones,OnePlus,2999,4.1,8000,38,Bluetooth,In-ear,ANC,Yes,5.3,Yes,12.4,USB-C,1
+Samsung Galaxy Buds2 Active Noise,Samsung,6999,4.2,8000,29,Bluetooth,In-ear,ANC,Yes,5.2,Yes,11,USB-C,1
+boAt Nirvana 715 ANC On-Ear Wireless,boAt,2499,4.0,10000,30,Bluetooth,On-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony WI-C100 Wireless In-Ear Headphones,Sony,1990,4.1,12000,25,Bluetooth,In-ear,None,Yes,5.0,No,9,Micro-USB,1
+JBL Tune 720BT Over-Ear Wireless,JBL,5999,4.2,8000,76,Bluetooth,Over-ear,None,Yes,5.3,No,40,USB-C,1
+Anker Soundcore Life Tune Pro ANC,Anker,9999,4.4,4000,60,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Skullcandy Venue Wireless ANC V2,Skullcandy,8999,4.2,3000,24,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Marshall Major V On-Ear Bluetooth,Marshall,13999,4.4,3000,80,Bluetooth,On-ear,None,Yes,5.1,No,40,USB-C,1
+Jabra Evolve2 65 MS Wireless Headset,Jabra,21999,4.5,2000,37,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Plantronics BackBeat FIT 505 Wireless,Plantronics,7990,4.2,2000,18,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,2
+boAt Nirvana 525 Pro ANC Wireless,boAt,5499,4.2,4000,45,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony WH-CH720N Wireless ANC V2,Sony,11990,4.4,8000,35,Bluetooth,Over-ear,ANC,Yes,5.2,No,30,USB-C,1
+JBL Live 500BT Wireless Over-Ear,JBL,8999,4.3,6000,30,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Anker Soundcore H30i Wireless,Anker,2499,4.1,10000,70,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+Noise HyperX Fusion Pro ANC,Noise,4999,4.2,3000,60,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 558 Pro Wireless,boAt,1799,4.0,8000,25,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+PTron Soundster Atom Wireless,PTron,899,3.7,8000,10,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Zebronics Zeb-Inferno Wireless Gaming,Zebronics,1499,3.8,6000,15,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Portronics Muffs N3 Wireless,Portronics,1799,4.0,4000,25,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+Mivi Collar 2B Wireless Headphones,Mivi,1299,4.0,6000,12,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Airdopes 141 Bluetooth TWS,boAt,1099,4.0,35000,36,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+Noise Buds Wireless 2 TWS Earbuds,Noise,1799,4.0,8000,36,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+PTron Bassbuds Plus TWS Earbuds,PTron,999,3.8,8000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,10,Micro-USB,1
+Zebronics Zeb-Sound Bomb TWS Earbuds,Zebronics,699,3.7,10000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,10,Micro-USB,1
+Mivi DuoPods F9 TWS Earbuds,Mivi,999,3.9,8000,36,Bluetooth,In-ear,None,Yes,5.3,Yes,13,USB-C,1
+Portronics Harmonics Twins 71 TWS,Portronics,1299,3.8,6000,36,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+boAt Airdopes 191 V2 TWS Earbuds,boAt,999,4.0,20000,20,Bluetooth,In-ear,None,Yes,5.3,Yes,10,USB-C,1
+Nothing CMF Buds 1 TWS Earphones,Nothing,1799,4.0,15000,36,Bluetooth,In-ear,None,Yes,5.3,Yes,12,USB-C,1
+boAt Rockerz 231 Bluetooth Earphones,boAt,799,3.9,20000,6,Bluetooth,In-ear,None,Yes,4.1,No,10,Micro-USB,1
+Sony WI-XB400 Extra Bass Wireless,Sony,2290,4.1,8000,15,Bluetooth,In-ear,None,Yes,4.1,No,12,Micro-USB,1
+JBL Tune 125BT Wireless In-Ear,JBL,1999,4.1,12000,16,Bluetooth,In-ear,None,Yes,5.0,No,8.6,Micro-USB,1
+Anker Soundcore Spirit Pro GVA Wireless,Anker,3499,4.2,6000,10,Bluetooth,In-ear,None,Yes,5.0,Yes,9.2,Micro-USB,1
+Skullcandy Riff Wireless 2 Alt,Skullcandy,2799,4.0,5000,34,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+boAt Airdopes 523 ANC TWS Earbuds,boAt,2799,4.1,8000,45,Bluetooth,In-ear,ANC,Yes,5.3,Yes,10,USB-C,1
+Noise Buds VS303 ANC TWS Earbuds,Noise,1799,4.0,8000,50,Bluetooth,In-ear,ANC,Yes,5.1,Yes,13,USB-C,1
+Realme Cobud S2 Wireless Headphones,Realme,3999,4.1,5000,30,Bluetooth,On-ear,None,Yes,5.0,No,40,USB-C,1
+OnePlus Bullets Wireless Z2 ANC,OnePlus,3999,4.2,6000,28,Bluetooth,In-ear,ANC,Yes,5.0,No,12,USB-C,1
+boAt Wave Surge Active Watch Bluetooth,boAt,2999,4.0,6000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+Jabra Sport Pace Wireless Earbuds,Jabra,5990,4.1,3000,5,Bluetooth,In-ear,None,Yes,5.0,Yes,5.5,Micro-USB,2
+Razer Hammerhead Pro V2 Wired,Razer,3999,4.2,5000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+HyperX Cloud Earbuds 2 Wired,HyperX,2999,4.2,8000,0,Wired,In-ear,None,Yes,0,No,14,3.5mm,2
+Corsair HS50 Pro Stereo Wired,Corsair,4499,4.2,8000,0,Wired,Over-ear,None,Yes,0,No,50,3.5mm,2
+Logitech H370 USB Computer Headset,Logitech,1795,4.1,10000,0,Wired,Over-ear,None,Yes,0,No,30,USB-A,2
+boAt Airdopes 441 TWS V2 Earbuds,boAt,1799,4.0,15000,6,Bluetooth,In-ear,ENC,Yes,5.1,Yes,8,USB-C,1
+Sony MDR-AS210AP Active Earphones,Sony,1890,4.1,8000,0,Wired,In-ear,None,Yes,0,Yes,13.5,3.5mm,1
+JBL Reflect Contour 2 BT Sports,JBL,5999,4.2,5000,10,Bluetooth,In-ear,None,Yes,5.0,Yes,5.8,Micro-USB,1
+Sennheiser CX 400BT True Wireless,Sennheiser,9990,4.3,4000,20,Bluetooth,In-ear,None,Yes,5.0,Yes,7,USB-C,2
+Audio-Technica ATH-CLR100BT True Wireless,Audio-Technica,5990,4.3,1500,15,Bluetooth,In-ear,None,Yes,5.0,Yes,5.5,USB-C,2
+AKG N200 Active Wireless In-Ear,AKG,6990,4.3,2000,8,Bluetooth,In-ear,None,Yes,5.0,No,9,Micro-USB,2
+1More Triple Driver In-Ear Earphones,1More,8999,4.5,2000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+1More Quad Driver In-Ear Earphones,1More,12999,4.5,1000,0,Wired,In-ear,None,No,0,No,10,3.5mm,1
+Campfire Audio Ara Wired In-Ear,Campfire,89990,4.7,100,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+FiiO FH3 Wired In-Ear Earphones,FiiO,9990,4.5,500,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+FiiO FD3 Pro Dynamic Driver In-Ear,FiiO,14990,4.5,300,0,Wired,In-ear,None,No,0,No,12,3.5mm,2
+Moondrop Aria 2 Dynamic Driver IEM,Moondrop,7990,4.5,400,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+Moondrop KATO Dynamic Driver IEM,Moondrop,10990,4.6,300,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+Tin Hifi T4 Plus Dynamic Driver IEM,Tin HiFi,8990,4.5,200,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+KZ ZSN Pro X Hybrid In-Ear,KZ,1499,4.2,3000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+KZ ZS10 Pro Hybrid In-Ear,KZ,2999,4.3,2500,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+KZ ZAX Hybrid 7-Driver In-Ear,KZ,4999,4.3,1500,0,Wired,In-ear,None,No,0,No,10,3.5mm,1
+Tripowin TC-01 Dynamic Driver IEM,Tripowin,2499,4.3,800,0,Wired,In-ear,None,No,0,No,10,3.5mm,1
+BLON BL-03 Dynamic Driver IEM,BLON,2499,4.4,1000,0,Wired,In-ear,None,No,0,No,10,3.5mm,1
+Dunu Titan S Dynamic Driver IEM,Dunu,7990,4.5,300,0,Wired,In-ear,None,No,0,No,13,3.5mm,2
+boAt BassHeads 110 Wired Earphone,boAt,399,3.9,35000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+boAt BassHeads 152 Wired Earphone,boAt,449,3.9,28000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+Sony MDR-EX155AP In-Ear Headphones,Sony,790,4.0,15000,0,Wired,In-ear,None,Yes,0,No,9,3.5mm,1
+JBL T110 In-Ear Headphones Wired,JBL,999,4.0,20000,0,Wired,In-ear,None,Yes,0,No,8.6,3.5mm,1
+Sennheiser CX 80S In-Ear Earphone,Sennheiser,1990,4.2,8000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,2
+Noise Shots Rush TWS Earbuds,Noise,1499,3.9,12000,25,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+PTron Bassbuds Club TWS Earbuds,PTron,599,3.6,15000,24,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+Zebronics Zeb-Flair Wireless Earphone,Zebronics,699,3.7,8000,10,Bluetooth,In-ear,None,Yes,5.0,No,10,Micro-USB,1
+Mivi DuoPods L50 TWS Earbuds,Mivi,799,3.8,10000,50,Bluetooth,In-ear,None,Yes,5.0,Yes,13,USB-C,1
+Portronics Harmonics Twins 51 TWS,Portronics,999,3.8,8000,30,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+boAt Airdopes 161 Truly Wireless,boAt,1099,4.0,30000,30,Bluetooth,In-ear,None,Yes,5.3,Yes,13,USB-C,1
+Nothing CMF Buds Pro 2 TWS Earphones,Nothing,3499,4.2,8000,43,Bluetooth,In-ear,ANC,Yes,5.3,Yes,12,USB-C,1
+boAt Rockerz 255 Wireless Earphone,boAt,999,4.0,22000,8,Bluetooth,In-ear,None,Yes,5.0,No,10,Micro-USB,1
+Noise Buds Connect TWS Earbuds,Noise,1199,3.9,12000,28,Bluetooth,In-ear,None,Yes,5.1,Yes,10,USB-C,1
+PTron Bassbuds Urban TWS Earbuds,PTron,699,3.7,10000,32,Bluetooth,In-ear,None,Yes,5.0,Yes,10,USB-C,1
+Zebronics Zeb-Sound Bomb C1 USB-C,Zebronics,799,3.7,8000,0,Wired,In-ear,None,Yes,0,No,10,USB-C,1
+Mivi DuoPods F12 TWS Earbuds,Mivi,1199,4.0,6000,50,Bluetooth,In-ear,None,Yes,5.3,Yes,13,USB-C,1
+Portronics Harmonics Twins Z5 TWS,Portronics,1999,4.0,4000,45,Bluetooth,In-ear,ENC,Yes,5.3,Yes,13,USB-C,1
+boAt Airdopes 141 Truly Wireless v2,boAt,999,4.0,30000,42,Bluetooth,In-ear,None,Yes,5.3,Yes,8,USB-C,1
+boAt Rockerz 255 F Sports BT V2,boAt,1099,4.0,15000,45,Bluetooth,In-ear,None,Yes,5.1,Yes,10,USB-C,1
+boAt Airdopes 213 TWS Earbuds,boAt,1699,4.1,8000,30,Bluetooth,In-ear,ENC,Yes,5.3,Yes,13,USB-C,1
+Noise Buds Smart 2 TWS Earphones,Noise,1699,4.0,8000,50,Bluetooth,In-ear,ENC,Yes,5.1,Yes,13,USB-C,1
+PTron Basspods Era TWS Earbuds,PTron,799,3.7,8000,36,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+Zebronics Zeb-Sound Bomb S2 Pro TWS,Zebronics,899,3.8,6000,36,Bluetooth,In-ear,ENC,Yes,5.1,Yes,10,USB-C,1
+boAt Airdopes 141 Gen3 TWS v2,boAt,1199,4.0,20000,42,Bluetooth,In-ear,None,Yes,5.3,Yes,8,USB-C,1
+Nothing CMF Neckband Pro,Nothing,1999,4.1,8000,12,Bluetooth,In-ear,ANC,Yes,5.3,No,13,USB-C,1
+boAt Rockerz 255 Pro Neckband,boAt,1299,4.0,15000,60,Bluetooth,In-ear,None,Yes,5.1,No,10,USB-C,1
+Sony WI-C200 Wireless In-Ear V2,Sony,2290,4.1,8000,15,Bluetooth,In-ear,None,Yes,5.0,No,9,Micro-USB,1
+JBL Tune 215BT Wireless V2,JBL,2499,4.1,8000,10,Bluetooth,In-ear,None,Yes,5.0,No,8.6,USB-C,1
+Anker Soundcore R100 TWS Earbuds,Anker,1999,4.1,10000,30,Bluetooth,In-ear,None,Yes,5.0,Yes,8,USB-C,1
+Skullcandy Sesh Evo True Wireless,Skullcandy,3999,4.1,5000,24,Bluetooth,In-ear,None,Yes,5.0,Yes,6,USB-C,1
+boAt Airdopes 161 Gen2 ANC,boAt,1799,4.1,10000,50,Bluetooth,In-ear,ANC,Yes,5.3,Yes,10,USB-C,1
+Noise Buds Alpha 2 TWS Earbuds,Noise,1199,3.9,10000,30,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+PTron Bassbuds Evo V3 TWS Earbuds,PTron,699,3.7,8000,32,Bluetooth,In-ear,None,Yes,5.1,Yes,13,USB-C,1
+Zebronics Zeb-Sound Bomb S3 Pro TWS,Zebronics,999,3.8,5000,40,Bluetooth,In-ear,ENC,Yes,5.3,Yes,10,USB-C,1
+Mivi DuoPods M60 TWS Earbuds,Mivi,1099,3.9,6000,60,Bluetooth,In-ear,None,Yes,5.3,Yes,13,USB-C,1
+Portronics Harmonics Twins 81 TWS,Portronics,1499,3.9,5000,36,Bluetooth,In-ear,None,Yes,5.3,Yes,13,USB-C,1
+boAt Airdopes 141 Gen4 TWS Earbuds,boAt,1299,4.0,15000,45,Bluetooth,In-ear,ENC,Yes,5.3,Yes,13,USB-C,1
+Nothing CMF Buds Pro 3 TWS Earphones,Nothing,3999,4.2,5000,45,Bluetooth,In-ear,ANC,Yes,5.4,Yes,13,USB-C,1
+boAt Rockerz 471 Bluetooth On-Ear,boAt,1999,4.0,10000,20,Bluetooth,On-ear,None,Yes,5.0,No,40,Micro-USB,1
+Sony MDR-XB450AP Extra Bass Wired,Sony,1890,4.1,15000,0,Wired,On-ear,None,Yes,0,No,30,3.5mm,1
+JBL Tune 500BT V2 On-Ear Wireless,JBL,2999,4.2,10000,16,Bluetooth,On-ear,None,Yes,5.0,No,32,Micro-USB,1
+Anker Soundcore Life 2 Neo V2,Anker,2799,4.2,10000,30,Bluetooth,Over-ear,None,Yes,5.0,No,40,USB-C,1
+Skullcandy Hesh Evo Wireless ANC,Skullcandy,6999,4.2,3000,36,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Marshall Monitor Bluetooth Headphones,Marshall,16999,4.3,3000,30,Bluetooth,Over-ear,None,Yes,5.0,No,40,Micro-USB,1
+Jabra Evolve2 65 UC Wireless Headset,Jabra,23999,4.5,1500,37,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,2
+Bose SoundLink Flex Wireless Speaker,Bose,11990,4.5,5000,12,Bluetooth,Over-ear,None,Yes,5.3,Yes,0,USB-C,1
+boAt Nirvana 561 ANC V2 Over Ear,boAt,2999,4.1,8000,45,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony WH-XB910N V2 Extra Bass ANC,Sony,13990,4.4,8000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+JBL Tune 770NC V2 Wireless ANC,JBL,8499,4.3,5000,70,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Sennheiser HD 450SE Wireless ANC,Sennheiser,8990,4.4,3000,30,Bluetooth,Over-ear,ANC,Yes,5.0,No,38,USB-C,2
+Anker Soundcore Life Q35 Multi V2,Anker,6999,4.3,6000,40,Bluetooth,Over-ear,ANC,Yes,5.0,No,40,USB-C,1
+HyperX Cloud Alpha S Wired Gaming,HyperX,10999,4.5,5000,0,Wired,Over-ear,None,Yes,0,No,50,USB-A,2
+Razer Kraken Ultimate Wired Gaming,Razer,10999,4.3,4000,0,Wired,Over-ear,None,Yes,0,No,50,USB-A,1
+Corsair HS75 XB Wireless Gaming,Corsair,12999,4.3,3000,24,Bluetooth,Over-ear,None,Yes,0,No,50,USB-A,2
+SteelSeries Arctis 7X Wireless Gaming,SteelSeries,13999,4.4,3000,24,Bluetooth,Over-ear,None,Yes,0,No,40,USB-C,2
+Logitech G535 Lightspeed V2 Wireless,Logitech,9999,4.3,3000,33,Bluetooth,Over-ear,None,Yes,0,No,40,Micro-USB,2
+boAt Nirvana 715 ANC V2 Wireless,boAt,2999,4.1,6000,30,Bluetooth,On-ear,ANC,Yes,5.0,No,40,USB-C,1
+boAt Rockerz 480 ANC Wireless V2,boAt,2499,4.1,6000,40,Bluetooth,On-ear,ANC,Yes,5.0,No,40,USB-C,1
+Sony WH-CH720N V2 Wireless ANC,Sony,12990,4.4,5000,35,Bluetooth,Over-ear,ANC,Yes,5.2,No,30,USB-C,1
+JBL Live 670NC Wireless ANC,JBL,9999,4.3,4000,70,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Anker Soundcore Space One Wireless ANC,Anker,7999,4.3,5000,40,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Nothing Ear 2 Gen2 TWS Earphones,Nothing,9999,4.3,4000,36,Bluetooth,In-ear,ANC,Yes,5.3,Yes,11,USB-C,1
+boAt Airdopes 621 ANC V2 TWS,boAt,2799,4.1,8000,40,Bluetooth,In-ear,ANC,Yes,5.3,Yes,10,USB-C,1
+Sony WF-1000XM4 Pro TWS Earbuds,Sony,17990,4.5,8000,8,Bluetooth,In-ear,ANC,Yes,5.2,Yes,6,USB-C,1
+Jabra Elite 10 Gen 2 TWS Earbuds,Jabra,20999,4.5,2000,27,Bluetooth,In-ear,ANC,Yes,5.4,Yes,10,USB-C,2
+Bose QuietComfort Earbuds,Bose,22990,4.4,3000,18,Bluetooth,In-ear,ANC,Yes,5.1,Yes,9,USB-C,1
+Sennheiser MOMENTUM True Wireless 4,Sennheiser,24990,4.5,1500,30,Bluetooth,In-ear,ANC,Yes,5.4,Yes,7,USB-C,2
+Marshall Motif II ANC TWS,Marshall,15999,4.4,1500,30,Bluetooth,In-ear,ANC,Yes,5.3,Yes,6,USB-C,1
+Audio-Technica ATH-TWX9 True Wireless,Audio-Technica,22990,4.5,1000,9,Bluetooth,In-ear,ANC,Yes,5.2,Yes,5.8,USB-C,2
+AKG N400NC True Wireless Earbuds,AKG,10990,4.3,1500,27,Bluetooth,In-ear,ANC,Yes,5.0,Yes,8,USB-C,2
+Campfire Audio Honeydew Wired IEM,Campfire,29990,4.6,100,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+FiiO FH7S Hybrid Wired IEM,FiiO,24990,4.6,200,0,Wired,In-ear,None,No,0,No,13.6,3.5mm,2
+Moondrop Blessing 3 Hybrid IEM,Moondrop,25990,4.6,150,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+Dunu SA6 Ultra Wired IEM,Dunu,29990,4.6,100,0,Wired,In-ear,None,No,0,No,8,3.5mm,2
+Tin Hifi T5 Wired Dynamic Driver IEM,Tin HiFi,4990,4.4,300,0,Wired,In-ear,None,No,0,No,10,3.5mm,2
+KZ ZES Hybrid IEM Earphones,KZ,1999,4.2,2000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+KZ AS16 Pro Earphones 16-Driver,KZ,8990,4.3,500,0,Wired,In-ear,None,No,0,No,10,3.5mm,1
+Tripowin Mele IEM Earphones,Tripowin,1999,4.3,600,0,Wired,In-ear,None,No,0,No,10,3.5mm,1
+BLON BL-05 Dynamic Driver IEM,BLON,3499,4.3,500,0,Wired,In-ear,None,No,0,No,10,3.5mm,1
+boAt Bassheads 103 USB-C Earphones,boAt,399,3.8,20000,0,Wired,In-ear,None,Yes,0,No,10,USB-C,1
+Sony MDR-EX650AP In-Ear Earphones,Sony,2490,4.2,8000,0,Wired,In-ear,None,Yes,0,No,13.5,3.5mm,1
+JBL T205 In-Ear Headphones,JBL,1299,4.0,15000,0,Wired,In-ear,None,Yes,0,No,8.6,3.5mm,1
+Sennheiser CX 150BT Wireless In-Ear,Sennheiser,3990,4.2,5000,10,Bluetooth,In-ear,None,Yes,5.0,No,10,USB-C,2
+Audio-Technica ATH-EQ300M In-Ear,Audio-Technica,2490,4.2,2000,0,Wired,In-ear,None,Yes,0,No,13.5,3.5mm,2
+1More Penta Driver In-Ear Earphones,1More,19990,4.5,500,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+boAt BassHeads 192 Wired Earphone,boAt,499,3.9,25000,0,Wired,In-ear,None,Yes,0,No,10,3.5mm,1
+boAt Nirvana Ion ANC V2 Over-Ear,boAt,4499,4.2,5000,40,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Sony WH-CH720N Wireless Over-Ear V3,Sony,13990,4.4,4000,35,Bluetooth,Over-ear,ANC,Yes,5.2,No,30,USB-C,1
+JBL Tune 770NC V3 Adaptive ANC,JBL,8999,4.3,4000,70,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+Anker Soundcore Space Q45 V2 ANC,Anker,9499,4.4,3000,65,Bluetooth,Over-ear,ANC,Yes,5.3,No,40,USB-C,1
+boAt Airdopes 141 Gen5 TWS Earbuds,boAt,1399,4.0,10000,50,Bluetooth,In-ear,ENC,Yes,5.3,Yes,13,USB-C,1
+Nothing Ear 3 TWS Earphones,Nothing,11999,4.3,3000,36,Bluetooth,In-ear,ANC,Yes,5.4,Yes,11,USB-C,1
+Sony WF-1000XM5 V2 TWS Earbuds,Sony,22990,4.6,4000,8,Bluetooth,In-ear,ANC,Yes,5.3,Yes,8.4,USB-C,1
+Jabra Elite 8 Active Gen 2 TWS,Jabra,17999,4.4,2000,32,Bluetooth,In-ear,ANC,Yes,5.4,Yes,8,USB-C,2
+Bose Ultra Open Earbuds,Bose,29990,4.3,1000,24,Bluetooth,In-ear,None,Yes,5.3,No,16.4,USB-C,1
+Sennheiser MOMENTUM Sport TWS,Sennheiser,22990,4.5,1000,20,Bluetooth,In-ear,ANC,Yes,5.4,Yes,7,USB-C,2
+Marshall Motif ANC II TWS V2,Marshall,16999,4.4,1000,20,Bluetooth,In-ear,ANC,Yes,5.4,Yes,6,USB-C,1
+Hifiman TWS600A True Wireless,Hifiman,9990,4.3,300,10,Bluetooth,In-ear,None,Yes,5.0,Yes,0,USB-C,2

@@ -1,0 +1,49 @@
+# Render deployment configuration
+# Docs: https://render.com/docs/yaml-spec
+#
+# Two services:
+#   1. headphone-backend  — FastAPI on Render Web Service (Python)
+#   2. headphone-frontend — Streamlit on Render Web Service (Python)
+#
+# IMPORTANT: Set BACKEND_URL in the frontend environment to the
+# public URL Render assigns to the backend service.
+
+services:
+
+  # ── FastAPI Backend ─────────────────────────────────────────
+  - type: web
+    name: headphone-backend
+    runtime: python
+    region: singapore          # closest to India; change to oregon/frankfurt as needed
+    plan: free
+    buildCommand: |
+      pip install pandas numpy scikit-learn xgboost fastapi "uvicorn[standard]" \
+                  pydantic joblib python-multipart python-dotenv httpx matplotlib seaborn
+      python src/preprocessing.py
+      python src/train.py
+      python src/evaluate_extended.py
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DB_PATH
+        value: /tmp/predictions.db    # Render free tier has ephemeral disk
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+    healthCheckPath: /health
+
+  # ── Streamlit Frontend ───────────────────────────────────────
+  - type: web
+    name: headphone-frontend
+    runtime: python
+    region: singapore
+    plan: free
+    buildCommand: |
+      pip install pandas numpy streamlit plotly requests python-dotenv scikit-learn joblib
+    startCommand: streamlit run app/dashboard.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    envVars:
+      - key: BACKEND_URL
+        # Replace this with the actual Render URL of headphone-backend after first deploy
+        value: https://headphone-backend.onrender.com
+      - key: PYTHON_VERSION
+        value: "3.11.0"

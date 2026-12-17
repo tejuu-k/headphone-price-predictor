@@ -1,0 +1,9 @@
+# Enforce LF line endings in the repository for all text files.
+# This ensures Dockerfiles and Python scripts work correctly on Linux CI/CD and containers.
+* text=auto eol=lf
+
+# Treat binary files as binary (no line-ending conversion)
+*.pkl    binary
+*.png    binary
+*.db     binary
+*.csv    text eol=lf

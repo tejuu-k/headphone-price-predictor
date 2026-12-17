@@ -1,0 +1,130 @@
+/* Headphone Price Predictor — Custom Streamlit Styles */
+
+/* ── Page header ─────────────────────────────────────────────────────────── */
+.main-header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    color: white;
+    text-align: center;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    color: #e94560;
+}
+
+/* ── Metric cards ────────────────────────────────────────────────────────── */
+.metric-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1.2rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #4C72B0;
+    margin-bottom: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.metric-card .label {
+    font-size: 0.85rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.3rem;
+}
+
+.metric-card .value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+/* ── Price result card ───────────────────────────────────────────────────── */
+.price-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    padding: 2rem;
+    color: white;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.4);
+}
+
+.price-card .price-label {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin-bottom: 0.5rem;
+}
+
+.price-card .price-value {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.price-card .price-range {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-top: 0.5rem;
+}
+
+/* ── Category badges ─────────────────────────────────────────────────────── */
+.badge {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.badge-budget    { background: #d4edda; color: #155724; }
+.badge-mid       { background: #cce5ff; color: #004085; }
+.badge-premium   { background: #e8d5ff; color: #4b0082; }
+.badge-ultra     { background: #fff3cd; color: #856404; }
+
+/* ── Confidence indicator ────────────────────────────────────────────────── */
+.confidence-high   { color: #28a745; font-weight: 700; }
+.confidence-medium { color: #fd7e14; font-weight: 700; }
+.confidence-low    { color: #dc3545; font-weight: 700; }
+
+/* ── Sidebar ─────────────────────────────────────────────────────────────── */
+section[data-testid="stSidebar"] {
+    background: #1a1a2e;
+    border-right: 1px solid #0f3460;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e0e0e0 !important;
+}
+
+/* ── Tables ──────────────────────────────────────────────────────────────── */
+.dataframe {
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 0.9rem;
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────────────── */
+.stButton > button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.6rem 2rem;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
