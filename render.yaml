@@ -2,48 +2,47 @@
 # Docs: https://render.com/docs/yaml-spec
 #
 # Two services:
-#   1. headphone-backend  — FastAPI on Render Web Service (Python)
-#   2. headphone-frontend — Streamlit on Render Web Service (Python)
+#   1. headphone-backend  -- FastAPI Web Service (Python)
+#   2. headphone-frontend -- Streamlit Web Service (Python)
 #
-# IMPORTANT: Set BACKEND_URL in the frontend environment to the
-# public URL Render assigns to the backend service.
+# NOTE: The frontend is better deployed on Streamlit Community Cloud (free, no sleep).
+# This file keeps both options available.
+#
+# IMPORTANT: After the backend deploys, copy its public URL and set it as
+# BACKEND_URL on the frontend service (dashboard or Render env var).
 
 services:
 
-  # ── FastAPI Backend ─────────────────────────────────────────
+  # -- FastAPI Backend --------------------------------------------------
   - type: web
     name: headphone-backend
     runtime: python
-    region: singapore          # closest to India; change to oregon/frankfurt as needed
+    region: singapore
     plan: free
-    buildCommand: |
-      pip install pandas numpy scikit-learn xgboost fastapi "uvicorn[standard]" \
-                  pydantic joblib python-multipart python-dotenv httpx matplotlib seaborn
-      python src/preprocessing.py
-      python src/train.py
-      python src/evaluate_extended.py
+    buildCommand: pip install -r requirements-backend.txt
     startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
     envVars:
       - key: ENVIRONMENT
         value: production
       - key: DB_PATH
-        value: /tmp/predictions.db    # Render free tier has ephemeral disk
+        value: /tmp/predictions.db
       - key: PYTHON_VERSION
         value: "3.11.0"
+      - key: PYTHONPATH
+        value: /opt/render/project/src
     healthCheckPath: /health
 
-  # ── Streamlit Frontend ───────────────────────────────────────
+  # -- Streamlit Frontend (alternative to Streamlit Community Cloud) ----
   - type: web
     name: headphone-frontend
     runtime: python
     region: singapore
     plan: free
-    buildCommand: |
-      pip install pandas numpy streamlit plotly requests python-dotenv scikit-learn joblib
+    buildCommand: pip install -r requirements-frontend.txt
     startCommand: streamlit run app/dashboard.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
     envVars:
       - key: BACKEND_URL
-        # Replace this with the actual Render URL of headphone-backend after first deploy
+        # Set this to your actual backend URL after the backend service is deployed
         value: https://headphone-backend.onrender.com
       - key: PYTHON_VERSION
         value: "3.11.0"

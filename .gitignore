@@ -27,10 +27,9 @@ ENV/
 Thumbs.db
 desktop.ini
 
-# Model artifacts (track only in Git LFS or exclude entirely)
-models/*.pkl
+# Model artifacts — pkl files are committed so Render does not need to retrain
+# models/*.pkl   <-- intentionally NOT excluded; 602 KB is within GitHub limits
 models/*.joblib
-!models/.gitkeep
 
 # Processed data (reproducible from raw + scripts)
 data/processed/*.csv
@@ -65,3 +64,4 @@ htmlcov/
 *.pem
 *.key
 secrets/
+.streamlit/secrets.toml

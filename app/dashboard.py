@@ -15,7 +15,11 @@ import plotly.express as px
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-BACKEND_URL = os.environ.get("BACKEND_URL", "http://localhost:8000")
+BACKEND_URL = (
+    st.secrets.get("BACKEND_URL", None)          # Streamlit Community Cloud secrets
+    or os.environ.get("BACKEND_URL", None)        # Render / Docker env var
+    or "http://localhost:8000"                     # local development fallback
+)
 DATA_PATH = os.path.join(ROOT, "data", "raw", "headphones.csv")
 MODELS_DIR = os.path.join(ROOT, "models")
 CSS_PATH = os.path.join(ROOT, "app", "styles", "custom.css")
